@@ -32,7 +32,6 @@ python -m streamlit run app.py
 ```
 
 ## Exemples de questions testées
-(à compléter avec tes vraies questions et les réponses obtenues, par exemple)
 - « Combien y a-t-il de lieux de chaque type à Paris ? »
 - « Quel code postal a le plus de pharmacies, et quel est leur taux d'accessibilité ? »
 - « Et pour les restaurants ? » (question de suivi)
